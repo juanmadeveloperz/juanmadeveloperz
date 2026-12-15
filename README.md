@@ -3,7 +3,7 @@
 
 ### Full Stack Developer | Automation & AI | COBOL & Mainframe Learner
 
-Técnico Superior en Desarrollo de Aplicaciones Web (DAW) con 18 años de experiencia profesional en el sector industrial, incluyendo liderazgo y coordinación de equipos.
+Técnico Superior en Desarrollo de Aplicaciones Web (DAW) con +10 años de experiencia profesional en el sector industrial, incluyendo liderazgo y coordinación de equipos.
 
 Actualmente enfocado en el desarrollo de software, la automatización de procesos, la inteligencia artificial y los sistemas empresariales.
 
