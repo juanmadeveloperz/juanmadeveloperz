@@ -1,18 +1,75 @@
-
 # ¡Hola! Soy Juanma Espiño 👋
 
-### Full Stack Developer | Automation & AI | COBOL & Mainframe Learner
+### Software Engineer | Full Stack Developer | SaaS & Product Development
 
-Técnico Superior en Desarrollo de Aplicaciones Web (DAW) con +10 años de experiencia profesional en el sector industrial, incluyendo liderazgo y coordinación de equipos.
+Técnico Superior en Desarrollo de Aplicaciones Web (DAW) con más de 10 años de trayectoria profesional en el sector industrial, incluyendo liderazgo y coordinación de equipos.
 
-Actualmente enfocado en el desarrollo de software, la automatización de procesos, la inteligencia artificial y los sistemas empresariales.
+Actualmente enfocado en el desarrollo de productos digitales, soluciones SaaS, automatización de procesos e inteligencia artificial aplicada al desarrollo de software.
+
+Disfruto especialmente del contacto directo con el cliente, de entender sus necesidades y convertir problemas cotidianos en soluciones tecnológicas.
 
 ![Location](https://img.shields.io/badge/Location-Sevilla%2C%20Spain-blue?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Software%20%26%20Product-8957e5?style=flat-square)
 
 ---
 
-## 🚀 Actualmente trabajando en
+## 🚀 Productos y soluciones para clientes
+
+### 📅 GoldSlot — SaaS Business Management
+
+![Status](https://img.shields.io/badge/Status-MVP%20in%20Production-2ea44f?style=flat-square)
+![Type](https://img.shields.io/badge/Architecture-Multi--Tenant-blue?style=flat-square)
+
+Plataforma SaaS multiempresa orientada a la digitalización y gestión de negocios de servicios.
+
+Actualmente en fase de validación con dos clientes reales: una autoescuela y una clínica de fisioterapia.
+
+- Gestión centralizada de empresas mediante Superadmin.
+- Gestión de usuarios, roles y permisos.
+- Planificación de clases, citas y servicios.
+- Gestión de alumnos y clientes.
+- Generación de informes económicos.
+- Interfaces adaptadas a dispositivos móviles.
+
+Participación en todo el ciclo de vida del producto, desde la identificación de necesidades y toma de requisitos hasta el desarrollo asistido por IA, despliegue y evolución mediante feedback de clientes.
+
+**Stack:** Next.js · React · TypeScript · PostgreSQL · Neon · Zod · Vercel
+
+[![GoldSlot](https://img.shields.io/badge/Visit-GoldSlot-2ea44f?style=for-the-badge&logo=vercel)](https://goldslotsaas.vercel.app/)
+
+🔒 Código privado · Acceso de demostración bajo solicitud.
+
+---
+
+### 🏥 Clínica Libra — Healthcare Digital Solutions
+
+![Status](https://img.shields.io/badge/Status-In%20Production-2ea44f?style=flat-square)
+![Client](https://img.shields.io/badge/Client-Real%20Business-blue?style=flat-square)
+
+Desarrollo y evolución de la presencia digital de una clínica de fisioterapia.
+
+- Desarrollo web responsive.
+- Optimización de rendimiento y SEO local.
+- Gestión de dominio, DNS y despliegue.
+- Integración con Google Search Console.
+- Optimización de accesibilidad y experiencia de usuario.
+
+**Actualmente desarrollando la versión 2.0**
+
+- Panel de administración de contenidos.
+- Gestión de imágenes y publicaciones.
+- Blog autogestionable.
+- Selector interactivo de zonas corporales.
+- Integración con WhatsApp.
+
+**Stack:** Vite · JavaScript · Next.js · Vercel
+
+[![Website](https://img.shields.io/badge/Visit-Clinica%20Libra-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://clinicalibra.es/)
+
+---
+
+## 🧪 Innovación y proyectos personales
 
 ### 🏰 GUILDVERSE — Business Simulation & AI
 
@@ -20,69 +77,96 @@ Actualmente enfocado en el desarrollo de software, la automatización de proceso
 
 Plataforma experimental de simulación empresarial ambientada en un universo de fantasía medieval.
 
-- Motor de simulación y gestión económica.
+- Simulación y gestión económica.
 - Agentes con roles diferenciados y memoria persistente.
 - Integración de inteligencia artificial mediante Groq.
-- Evolución hacia un sistema de agentes autónomos y colaborativos.
+- Arquitectura monorepo.
+- Evolución hacia agentes autónomos y colaborativos.
 
-**Stack:** React · TypeScript · Node.js · PostgreSQL · Prisma · Docker
+**Stack:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma · Docker
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GUILDVERSE-2ea44f?style=for-the-badge&logo=vercel)](https://guildverse-demo.vercel.app/)
 [![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/juanmadeveloperz/guildverse-demo)
 
-### 🏦 GUILD BANK — COBOL & Mainframe
+---
+
+### 🚛 CAPtain — Educational Platform
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
 
-Proyecto formativo de simulación bancaria orientado al aprendizaje de COBOL y sistemas Mainframe.
+Aplicación educativa nacida de una necesidad personal durante mi preparación para el Certificado de Aptitud Profesional (CAP) de mercancías.
 
-- Gestión de cuentas y operaciones bancarias.
-- Validación de transacciones.
-- Procesamiento de datos y registros.
+- Banco de preguntas interactivas.
+- Explicaciones técnicas y simplificadas.
+- Recursos visuales y técnicas de memorización.
+- Seguimiento del progreso.
+- Aprendizaje mediante repetición espaciada.
+- Experiencia móvil mediante PWA.
 
-**Stack:** COBOL · GnuCOBOL
+**Stack:** Next.js · TypeScript · Tailwind CSS · PostgreSQL · Supabase · Vercel
 
 ---
 
 ## 🛠️ Stack tecnológico
 
-**Frontend**
+### Frontend
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind)
 
-**Backend**
+### Backend
 
 ![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,express,php)
 
-**Bases de datos**
+### Bases de datos
 
-![Database](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
+![Database](https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,prisma)
 
-**DevOps y herramientas**
+### DevOps y herramientas
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,prisma,postman,vscode)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode)
 
-**Automatización e IA:** n8n · Groq · REST APIs · Agentes IA
+**Automatización e IA**
 
-**En formación:** COBOL · Mainframe · AWS · Jenkins · GitHub Actions
+Desarrollo asistido por IA · n8n · Groq · REST APIs · Agentes IA
 
-**Metodologías:** SOLID · Clean Code · TDD · Agile · Kanban
+**Arquitectura y buenas prácticas**
+
+MVC · APIs REST · SaaS · Multi-Tenant · SOLID · Clean Code · Testing
+
+**En formación**
+
+COBOL · Mainframe · AWS · CI/CD · Arquitectura de software
 
 ---
 
 ## 📂 Otros proyectos
 
-| Proyecto | Descripción | Estado |
+| Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [GoldSlot](https://github.com/juanmadeveloperz/goldslot-local) | Plataforma de gestión educativa en Java y Servlets, desarrollada para un cliente real | ⏸️ En pausa |
-| [MotorLabs & Riders](https://github.com/juanmadeveloperz/motorlabsandriders-backend) | Plataforma Full Stack MERN sobre motociclismo | ✅ MVP |
-| PawManager | Aplicación de gestión veterinaria con stack MERN | 📁 Portfolio |
+| 🏦 Guild Bank | Simulación bancaria y aprendizaje de sistemas empresariales | COBOL, GnuCOBOL |
+| 🏍️ [MotorLabs & Riders](https://github.com/juanmadeveloperz/motorlabsandriders-backend) | Plataforma de contenidos sobre motociclismo | MERN |
+| 🐾 PawManager | Aplicación de gestión veterinaria | MERN, Cypress |
+| ☁️ AEMET API | Integración y procesamiento de datos meteorológicos | Java, Spring Boot |
+| 📚 [GoldSlot Legacy](https://github.com/juanmadeveloperz/goldslot-local) | Primera versión de gestión educativa | Java, JSP, Servlets |
+
+---
+
+## 💡 Mi enfoque de trabajo
+
+- Comprender el problema antes de desarrollar la solución.
+- Mantener una comunicación directa con el usuario final.
+- Construir MVP funcionales y validar hipótesis.
+- Incorporar inteligencia artificial al proceso de desarrollo.
+- Evolucionar los productos a partir de necesidades reales.
+- Mejorar continuamente mis conocimientos técnicos y autonomía como desarrollador.
 
 ---
 
 ## 🎯 Objetivo profesional
 
-Incorporarme a un equipo de desarrollo de software donde aportar mi experiencia profesional, capacidad de resolución de problemas y conocimientos técnicos, mientras continúo especializándome en sistemas empresariales, automatización y Mainframe.
+Incorporarme a un equipo donde pueda combinar desarrollo de software, conocimiento de negocio y visión de producto.
+
+Me interesa especialmente participar en la construcción y evolución de productos SaaS, aplicaciones empresariales y soluciones de automatización que tengan un impacto real en el día a día de sus usuarios.
 
 ---
 
